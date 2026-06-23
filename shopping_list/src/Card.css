@@ -1,0 +1,35 @@
+.card {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background-color: #eeeeee;
+    border-radius: 10px;
+    cursor: pointer;
+    line-height: 30px;
+}
+
+.card.--done {
+    text-decoration: line-through;
+    color: #999999;
+    background-color: #f7f7f7;
+}
+
+.card.--done .card-checkbox {
+    opacity: 0.5;
+}
+
+li + li {
+    margin-top: 15px;
+}
+
+.card-checkbox {
+    margin-right: 15px;
+}
+
+.card-input {
+    flex: 1;
+    padding: 0px 10px;
+    line-height: 30px;
+    border: none;
+    background: transparent;
+}

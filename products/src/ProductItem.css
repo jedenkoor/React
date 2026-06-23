@@ -1,0 +1,46 @@
+.product {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.product__image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border: 1px solid #ddd;
+    margin-bottom: 8px;
+    border-radius: 12px;
+}
+
+.product__row {
+    display: flex;
+    align-items: center;
+}
+
+.product__discount {
+    margin-right: 8px;
+    font-size: 22px;
+    color: #00ce00;
+    font-weight: bold;
+}
+
+.product__discount + .product__price {
+    text-decoration: line-through;
+    color: #bebebe;
+    font-size: 14px;
+}
+
+.product__price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000;
+}
+
+.product__title {
+    font-size: 16px;
+    font-weight: normal;
+    margin: 12px 0 0;
+}

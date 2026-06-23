@@ -1,0 +1,68 @@
+{
+  "1efd4999-66c4-45bb-8cc6-380f502ac6e0": {
+    "id": "1efd4999-66c4-45bb-8cc6-380f502ac6e0",
+    "text": "Привет!",
+    "authorId": "9878f52d-477e-4c6c-ba08-97ceaf67308f",
+    "createdAt": 1704667927784
+  },
+  "cb1ba1bd-1456-4e83-84f7-d713466dee21": {
+    "id": "cb1ba1bd-1456-4e83-84f7-d713466dee21",
+    "text": "Как дела?",
+    "authorId": "9878f52d-477e-4c6c-ba08-97ceaf67308f",
+    "createdAt": 1704668049395
+  },
+  "5500d6e3-ae06-4a73-9a68-48062ccf0c2d": {
+    "id": "5500d6e3-ae06-4a73-9a68-48062ccf0c2d",
+    "text": "Неплохо :)",
+    "authorId": "df7182dd-b3c6-46cf-9133-f922f988c75d",
+    "createdAt": 1704901834902
+  },
+  "35b6baa1-4f41-4886-89bf-20dd83b78364": {
+    "id": "35b6baa1-4f41-4886-89bf-20dd83b78364",
+    "text": "А ты как?",
+    "authorId": "df7182dd-b3c6-46cf-9133-f922f988c75d",
+    "createdAt": 1704901870088
+  },
+  "e5bef155-f6ba-4799-a479-91c73de9e277": {
+    "id": "e5bef155-f6ba-4799-a479-91c73de9e277",
+    "text": "Всем привет!",
+    "authorId": "df905e8b-4642-4e9f-96c7-31efa4834170",
+    "createdAt": 1781703034088
+  },
+  "e9759e6c-169f-49bc-82dc-4c5052205a1c": {
+    "id": "e9759e6c-169f-49bc-82dc-4c5052205a1c",
+    "text": "Всем привет!",
+    "authorId": "df905e8b-4642-4e9f-96c7-31efa4834170",
+    "createdAt": 1781703074933
+  },
+  "ad683d68-8435-4b62-b677-45dd4740aab3": {
+    "id": "ad683d68-8435-4b62-b677-45dd4740aab3",
+    "text": "12345678910",
+    "authorId": "df905e8b-4642-4e9f-96c7-31efa4834170",
+    "createdAt": 1781943671474
+  },
+  "6d2b4cc4-413a-4403-b7ae-af45948d5faa": {
+    "id": "6d2b4cc4-413a-4403-b7ae-af45948d5faa",
+    "text": "012345678910",
+    "authorId": "df905e8b-4642-4e9f-96c7-31efa4834170",
+    "createdAt": 1781953086103
+  },
+  "94e25d00-e5b5-452b-bbb9-67edbed25ebc": {
+    "id": "94e25d00-e5b5-452b-bbb9-67edbed25ebc",
+    "text": "12345678910ll",
+    "authorId": "6d7f1411-593a-4f9d-aa5d-0d7ec655d940",
+    "createdAt": 1781958331953
+  },
+  "ba3f1d7a-6c89-42a7-99e9-56d0669769eb": {
+    "id": "ba3f1d7a-6c89-42a7-99e9-56d0669769eb",
+    "text": "вфырвол ло рвфло рфл рф",
+    "authorId": "6d7f1411-593a-4f9d-aa5d-0d7ec655d940",
+    "createdAt": 1781958450468
+  },
+  "f2e9ea90-c6ba-4cab-acc1-f112fad0b46c": {
+    "id": "f2e9ea90-c6ba-4cab-acc1-f112fad0b46c",
+    "text": "1212312312312312",
+    "authorId": "6d7f1411-593a-4f9d-aa5d-0d7ec655d940",
+    "createdAt": 1781958612015
+  }
+}
