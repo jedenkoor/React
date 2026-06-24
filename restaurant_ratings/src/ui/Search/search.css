@@ -1,0 +1,27 @@
+.search {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search svg {
+  position: absolute;
+  left: 10px;
+  width: 25px;
+  height: auto;
+  pointer-events: none;
+}
+
+.search input {
+  flex: 1;
+  border: none;
+  background: #f6eae8;
+  padding: 15px 15px 15px 40px;
+  border-radius: 10px;
+  color: #c29490;
+  font-size: 16px;
+}
+
+.search input::placeholder {
+  color: #c29490;
+}

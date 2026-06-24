@@ -4,14 +4,14 @@
       "id": "1",
       "name": "Mama's Kitchen",
       "description": "American, 4.7 stars",
-      "raiting": 4,
+      "raiting": 1,
       "url": "/mamas-kitchen.png"
     },
     {
       "id": "2",
       "name": "The Burger Joint",
       "description": "American, 4.6 stars",
-      "raiting": 4,
+      "raiting": 5,
       "url": "/burger-joint.png"
     },
     {
@@ -25,7 +25,14 @@
       "id": "4",
       "name": "Taco Fiesta",
       "description": "American, 4.8 stars",
-      "raiting": 4,
+      "raiting": 1,
+      "url": "/taco-fiesta.png"
+    },
+    {
+      "id": "5",
+      "name": "Taco Fiesta 2",
+      "description": "American, 4.8 stars",
+      "raiting": 5,
       "url": "/taco-fiesta.png"
     }
   ]

@@ -1,0 +1,38 @@
+.card {
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  margin-bottom: 20px;
+  color: #c29490;
+}
+
+.card button {
+  padding: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.card .star__icon {
+  color: #f7b4ae;
+}
+
+.card .star__icon.active {
+  fill: #fa3412;
+  color: #fa3412;
+  cursor: pointer;
+}

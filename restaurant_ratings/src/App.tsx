@@ -1,29 +1,19 @@
-import StarIcon from './assets/star.svg?react'
-import LogoIcon from './assets/stair.svg?react'
 import './styles.css'
+
+import { Header } from './ui/Header/Header.tsx'
+import { RestaurantsPage } from './pages/RestaurantsPage.tsx'
+import { Footer } from './ui/Footer/Footer.tsx'
+
+import { QueryClientProvider } from '@tanstack/react-query'
+import { queryClient } from './api/queryClient';
 
 function App() {
   return (
-    <>
-      <header>
-        <div className="logo">
-          <LogoIcon width={16} height={16} className="logo__icon" />
-          <span>Eats</span>
-        </div>
-        <div className="profile">
-          <img alt="profile" src="/avatar.png" />
-        </div>
-      </header>
-      <main>
-        <input placeholder="Search for restaurants" />
-        <section></section>
-      </main>
-      <footer>
-        <p>Privacy Policy</p>
-        <p className="corporation">2022 Eats</p>
-        <p>Terms Of Service</p>
-      </footer>
-    </>
+    <QueryClientProvider client={queryClient}>
+      <Header />
+      <RestaurantsPage />
+      <Footer />
+    </QueryClientProvider>
   )
 }
 
